@@ -1,4 +1,4 @@
-import type { Votes } from '../types/votes';
+import type { Votes } from '../../types/votes';
 import css from './VoteStats.module.css';
 
 interface VoteStatsProps {
@@ -8,7 +8,6 @@ interface VoteStatsProps {
 }
 
 const VoteStats = ({ votes, totalVotes, positiveRate }: VoteStatsProps) => {
-  //const total = count.good + count.neutral + count.bad;
   return (
     <div className={css.container}>
       <p className={css.stat}>
